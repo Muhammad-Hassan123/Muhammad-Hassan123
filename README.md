@@ -1,0 +1,20 @@
+# Muhammad Hassan
+
+AI engineer. I build LLM applications (RAG, structured outputs, evaluation and guardrails) and the backend and data work they run on, mostly in Python, FastAPI and Postgres.
+
+My work code is private (client work). This account has my personal projects and open-source fixes.
+
+### Projects
+
+- [local-video-studio](https://github.com/Muhammad-Hassan123/local-video-studio): turns a screenplay into a finished long-form video on one consumer GPU, with local TTS voices, FLUX images through ComfyUI and no paid APIs. Python.
+- [fbr-pos-invoicing](https://github.com/Muhammad-Hassan123/fbr-pos-invoicing): point of sale with tax-authority digital invoicing. ASP.NET Core Web API, EF Core, SQL Server, React.
+- [mini-c-parser-rust](https://github.com/Muhammad-Hassan123/mini-c-parser-rust): front end for a small C-like language: three lexers compared side by side, a recursive-descent parser and JSON AST output. Rust.
+- [Data-Structures-cpp](https://github.com/Muhammad-Hassan123/Data-Structures-cpp): AVL tree, hash map and set, heap, trie, graph and more, written from scratch. C++.
+
+### Open source
+
+- **qdrant/qdrant-client** [#1740](https://github.com/qdrant/qdrant-client/pull/1740): stops local mode from putting two collections in one storage folder on case-insensitive file systems, where their points were silently mixed. In review.
+
+### Links
+
+[Portfolio](https://muhammad-hassan123.github.io) · [LinkedIn](https://www.linkedin.com/in/muhammad-hassan-929312338) · mhassan.workmail@gmail.com
