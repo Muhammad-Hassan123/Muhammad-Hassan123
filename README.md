@@ -14,6 +14,7 @@ My work code is private (client work). This account has my personal projects and
 
 - **qdrant/qdrant-client** [#1740](https://github.com/qdrant/qdrant-client/pull/1740): stops local mode from putting two collections in one storage folder on case-insensitive file systems, where their points were silently mixed. In review.
 - **milvus-io/pymilvus** [#3977](https://github.com/milvus-io/pymilvus/pull/3977): fixes a unit test that failed at random on Windows CI. On Python before 3.13, Windows `time.monotonic()` only ticks every 15.6 ms, so a 10 ms sleep could read as no time passed. In review.
+- **docling-project/docling** [#5777](https://github.com/docling-project/docling/pull/5777): in the new MediaWiki backend, text after an image or infobox on the same line became a code block, because its leading space looked like the wikitext indent for preformatted text. In review.
 
 ### Links
 
