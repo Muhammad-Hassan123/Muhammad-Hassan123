@@ -13,6 +13,7 @@ My work code is private (client work). This account has my personal projects and
 ### Open source
 
 - **qdrant/qdrant-client** [#1740](https://github.com/qdrant/qdrant-client/pull/1740): stops local mode from putting two collections in one storage folder on case-insensitive file systems, where their points were silently mixed. In review.
+- **milvus-io/pymilvus** [#3977](https://github.com/milvus-io/pymilvus/pull/3977): fixes a unit test that failed at random on Windows CI. On Python before 3.13, Windows `time.monotonic()` only ticks every 15.6 ms, so a 10 ms sleep could read as no time passed. In review.
 
 ### Links
 
